@@ -99,6 +99,16 @@ Detailed, action-level event data for individual matches (passes, shots, dribble
 
 ---
 
+**European Football Draws and Home Advantage, 2020–24**
+- **URL:** https://doi.org/10.5281/zenodo.24287364
+- **Format:** CSV files in a ZIP archive
+- **License:** [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- **Coverage:** 7,230 regular-season matches in the Premier League, Bundesliga, La Liga, Ligue 1, and Serie A, 2020/21–2023/24
+- **Features:** Full-time scores and outcomes, plus match counts and home-win, draw, and away-win rates for 20 league-seasons
+- **Notes:** Public download without registration. Derived from a pinned OpenFootball revision. Draws are included when calculating each outcome rate.
+
+---
+
 **API-Football (RapidAPI)**
 - **URL:** https://www.api-football.com/
 - **Format:** REST API / JSON
